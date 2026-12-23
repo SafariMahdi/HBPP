@@ -1,7 +1,11 @@
-# HBPP
+# HBPP: A transformer-inspired architecture for physics-informed learning of parametric PDEs
 
-Code for the paper *HBPP: A Transformer-Informed Neural Operator for
-Physics-Informed Learning of Parametric PDEs*.
+Code for the paper *HBPP: A transformer-inspired architecture for physics-informed learning of parametric PDEs*.
+Official PyTorch implementation of HBPP, published in Neurocomputing (2026).
+
+Mahdi Safari, Zahed Rahmati, Mostafa Abbaszadeh, Mostafa Shamsi.
+
+[Published paper](https://doi.org/10.1016/j.neucom.2026.134601)
 
 Each script is self-contained: it builds the model, trains it with the
 physics-informed loss, and writes the figures and logs into a timestamped
