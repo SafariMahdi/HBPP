@@ -35,6 +35,7 @@ code falls back to CPU/MPS.
 @article{SAFARI2026134601,
 title = {HBPP: A transformer-inspired architecture for physics-informed learning of parametric PDEs},
 journal = {Neurocomputing},
+volume = {702},
 pages = {134601},
 year = {2026},
 issn = {0925-2312},
